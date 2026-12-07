@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CherishOurOceans — Life Below Water | UN SDG 14</title>
+  <meta name="description" content="CherishOurOceans: A responsive multi-page HTML, CSS, and vanilla JavaScript website raising awareness and encouraging action for UN Sustainable Development Goal 14: Life Below Water.">
+  <meta property="og:title" content="CherishOurOceans — Life Below Water">
+  <meta property="og:description" content="CherishOurOceans: A responsive multi-page HTML, CSS, and vanilla JavaScript website raising awareness and encouraging action for UN Sustainable Development Goal 14: Life Below Water.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- SHARED SITE HEADER -->
+  <header class="site-header">
+    <div class="container header-bar">
+      <a href="index.html" class="brand-logo">CherishOur<span>Oceans</span></a>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-pressed="false"
+          aria-label="Switch to Deep Ocean dark theme"
+        >
+          Deep Ocean
+        </button>
+        <a href="contact.html#pledge-section" class="btn btn-coral header-cta">Take Pledge</a>
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          Menu
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="about.html">About SDG 14</a></li>
+          <li><a href="issues.html">Issues</a></li>
+          <li><a href="action.html">Take Action</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- POSTER HERO SECTION -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-card">
+            <span class="kicker">UN Sustainable Development Goal 14 · Life Below Water</span>
+            <h1>Protect Our Oceans. Preserve Life Below Water.</h1>
+            <p class="lead-text">
+              Healthy oceans regulate our global climate, generate over half of the oxygen we breathe, and sustain billions of lives. Discover why marine ecosystems are under threat and how everyday choices can help restore them.
+            </p>
+            <div class="button-row">
+              <a href="about.html" class="btn btn-primary">Explore SDG 14</a>
+              <a href="action.html" class="btn btn-yellow">See How to Help</a>
+            </div>
+          </div>
+
+          <figure class="hero-media-frame">
+            <div class="poster-media">
+              <img
+                src="src/assets/images/hero_ocean_reef_1796484680661.jpg"
+                alt="Vibrant coral reef teeming with colorful marine fish beneath sunlit ocean waves"
+                referrerpolicy="no-referrer"
+              >
+            </div>
+            <figcaption class="media-caption">
+              Fig. 01 · Thriving coral reefs shelter roughly 25% of all known marine species.
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- MARINE IMPACT STATISTICS STRIP -->
+        <div class="stats-strip" aria-label="Key ocean statistics">
+          <article class="stat-block">
+            <span class="stat-value">70%+</span>
+            <p class="stat-label">Of Earth's surface is covered by oceans, driving global weather and oxygen production.</p>
+          </article>
+          <article class="stat-block">
+            <span class="stat-value">3 Billion+</span>
+            <p class="stat-label">People worldwide depend directly on marine and coastal biodiversity for their livelihoods.</p>
+          </article>
+          <article class="stat-block">
+            <span class="stat-value">11M Tons</span>
+            <p class="stat-label">Of plastic waste enter our oceans every year, threatening wildlife and coastal food chains.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLEANER WRASSE TEAMWORK SPOTLIGHT -->
+    <section class="section section-mist" aria-labelledby="wrasse-heading">
+      <div class="container">
+        <div class="wrasse-grid">
+          <div class="wrasse-story-card">
+            <div class="wrasse-emblem-row">
+              <svg class="wrasse-svg" viewBox="0 0 80 44" aria-hidden="true">
+                <path d="M12 14 C24 5, 42 5, 56 14 C42 23, 24 23, 12 14 Z" fill="#0A97D9" stroke="#071A2F" stroke-width="2.5"/>
+                <polygon points="12,14 3,7 3,21" fill="#0A97D9" stroke="#071A2F" stroke-width="2.5"/>
+                <line x1="20" y1="14" x2="49" y2="14" stroke="#071A2F" stroke-width="3"/>
+                <circle cx="47" cy="12" r="1.8" fill="#FFFFFF"/>
+                <path d="M24 31 C36 22, 54 22, 68 31 C54 40, 36 40, 24 31 Z" fill="#E84A27" stroke="#071A2F" stroke-width="2.5"/>
+                <polygon points="68,31 77,24 77,38" fill="#E84A27" stroke="#071A2F" stroke-width="2.5"/>
+                <line x1="31" y1="31" x2="60" y2="31" stroke="#071A2F" stroke-width="3"/>
+                <circle cx="33" cy="29" r="1.8" fill="#FFFFFF"/>
+              </svg>
+              <span class="kicker">Our Mascot &amp; Inspiration · Cleaner Wrasse</span>
+            </div>
+            <h2 id="wrasse-heading">Small Cleaners, Shared Responsibility</h2>
+            <p>
+              On healthy coral reefs, tiny <strong>cleaner wrasse</strong> run bustling "cleaning stations." Working together in cooperative pairs, they gently remove parasites and dead tissue from sea turtles, rays, and much larger reef fish—keeping the entire reef thriving.
+            </p>
+            <ul class="wrasse-facts">
+              <li>
+                <strong>Cooperative Teamwork:</strong> Paired cleaner wrasse coordinate their cleaning routines so visiting marine life get thorough, stress-free care.
+              </li>
+              <li>
+                <strong>Reef-Wide Impact:</strong> Scientists have found that when cleaner wrasse disappear, reef fish diversity drops sharply—proving small helpers protect big ecosystems.
+              </li>
+              <li>
+                <strong>The CherishOurOceans Lesson:</strong> Just like cleaner wrasse, everyday people working together keep coastal waters clean and resilient.
+              </li>
+            </ul>
+          </div>
+
+          <figure class="hero-media-frame">
+            <div class="poster-media">
+              <img
+                src="/src/assets/images/cleaner_wrasse_station_1796489482684.jpg"
+                alt="Two blue-striped cleaner wrasse fish working together to clean a green sea turtle beside vibrant orange coral reefs"
+                referrerpolicy="no-referrer"
+              >
+            </div>
+            <figcaption class="media-caption">
+              Fig. 02 · A pair of cleaner wrasse cooperating at a coral reef cleaning station alongside a green sea turtle.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE 1: INTERACTIVE OCEAN PHOTO CAROUSEL -->
+    <section class="section" aria-labelledby="carousel-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="kicker">Visual Field Dispatch · Interactive Showcase</span>
+          <h2 id="carousel-heading">Inside Our Changing Oceans</h2>
+          <p>
+            Use the controls below to step through four snapshots of life below water—from vital marine ecosystems to urgent pollution threats and community recovery efforts.
+          </p>
+        </div>
+
+        <div id="ocean-carousel" class="carousel-shell" role="region" aria-roledescription="carousel" aria-label="Ocean conservation photo showcase">
+          <div class="carousel-viewport">
+            <article class="carousel-slide active">
+              <div class="carousel-image-box">
+                <img
+                  src="/src/assets/images/hero_ocean_reef_1796484680661.jpg"
+                  alt="Colorful coral reef ecosystem with dense schools of reef fish in clear blue water"
+                  referrerpolicy="no-referrer"
+                >
+              </div>
+              <div class="carousel-caption-bar">
+                <span class="card-meta">Slide 01 · Biodiversity Hotspot</span>
+                <h3>Coral Reefs: Rainforests of the Sea</h3>
+                <p>Although coral reefs cover less than 1% of the ocean floor, they support a quarter of all marine life and shield coastal towns from storm surges.</p>
+              </div>
+            </article>
+
+            <article class="carousel-slide">
+              <div class="carousel-image-box">
+                <img
+                  src="/src/assets/images/carousel_plastic_tide_1796484680862.jpg"
+                  alt="Floating plastic bottles and translucent plastic bags drifting underwater in ocean currents"
+                  referrerpolicy="no-referrer"
+                >
+              </div>
+              <div class="carousel-caption-bar">
+                <span class="card-meta card-meta-barrier">Slide 02 · Marine Pollution</span>
+                <h3>The Rising Tide of Single-Use Plastic</h3>
+                <p>Packaging waste breaks down into microplastics that enter fish and seabird food webs, making land-based waste reduction an urgent SDG 14 priority.</p>
+              </div>
+            </article>
+
+            <article class="carousel-slide">
+              <div class="carousel-image-box">
+                <img
+                  src="/src/assets/images/carousel_kelp_forest_1796484683467.jpg"
+                  alt="Tall underwater kelp forest illuminated by golden sunlight rays piercing blue ocean water"
+                  referrerpolicy="no-referrer"
+                >
+              </div>
+              <div class="carousel-caption-bar">
+                <span class="card-meta">Slide 03 · Blue Carbon Habitats</span>
+                <h3>Kelp Forests &amp; Coastal Carbon Sinks</h3>
+                <p>Underwater forests, seagrasses, and mangroves capture carbon far faster than many land forests while providing safe nurseries for young fish.</p>
+              </div>
+            </article>
+
+            <article class="carousel-slide">
+              <div class="carousel-image-box">
+                <img
+                  src="/src/assets/images/carousel_beach_cleanup_1796484684064.jpg"
+                  alt="Young community volunteers collecting plastic waste in sorting sacks along a sunny tropical shoreline"
+                  referrerpolicy="no-referrer"
+                >
+              </div>
+              <div class="carousel-caption-bar">
+                <span class="card-meta">Slide 04 · Community Action</span>
+                <h3>Local Coastlines, Collective Recovery</h3>
+                <p>Student-led cleanups, sustainable seafood choices, and stronger coastal conservation policies turn awareness into measurable marine protection.</p>
+              </div>
+            </article>
+            <article class="carousel-slide">
+              <div class="carousel-image-box">
+                <img
+                  src="/src/assets/images/cleaner_wrasse_station_1796489482684.jpg"
+                  alt="Two cleaner wrasse cooperating to clean a sea turtle over bright orange corals"
+                  referrerpolicy="no-referrer"
+                >
+              </div>
+              <div class="carousel-caption-bar">
+                <span class="card-meta">Slide 05 · Reef Mutualism</span>
+                <h3>Cleaner Wrasse: Nature's Reef Cleanup Crew</h3>
+                <p>Working together in cooperative pairs, cleaner wrasse maintain healthy fish populations across reefs—reminding us that conservation relies on teamwork.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="carousel-controls">
+            <div class="carousel-buttons">
+              <button type="button" id="carousel-prev" class="carousel-btn" aria-label="Previous slide">Previous</button>
+              <button type="button" id="carousel-next" class="carousel-btn" aria-label="Next slide">Next</button>
+            </div>
+
+            <div class="carousel-status">
+              <span id="carousel-counter" class="carousel-counter" aria-live="polite">Slide 1 of 5</span>
+              <div class="carousel-dots" role="tablist" aria-label="Choose a slide">
+                <button type="button" class="carousel-dot active" data-slide="0" aria-label="Go to slide 1" aria-selected="true"></button>
+                <button type="button" class="carousel-dot" data-slide="1" aria-label="Go to slide 2" aria-selected="false"></button>
+                <button type="button" class="carousel-dot" data-slide="2" aria-label="Go to slide 3" aria-selected="false"></button>
+                <button type="button" class="carousel-dot" data-slide="3" aria-label="Go to slide 4" aria-selected="false"></button>
+                <button type="button" class="carousel-dot" data-slide="4" aria-label="Go to slide 5" aria-selected="false"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY SDG 14 MATTERS SECTION -->
+    <section class="section section-mist" aria-labelledby="pillars-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="kicker">Why It Matters</span>
+          <h2 id="pillars-heading">Four Reasons Healthy Oceans Sustain Everyone</h2>
+          <p>Even if you live miles away from the coast, every breath, meal, and weather pattern connects back to the health of our seas.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="poster-card">
+            <span class="card-number">01.</span>
+            <h3>Climate Regulation</h3>
+            <p>Oceans absorb around 30% of human-produced carbon dioxide and over 90% of excess heat, buffering global temperatures.</p>
+          </article>
+
+          <article class="poster-card">
+            <span class="card-number">02.</span>
+            <h3>Global Food Security</h3>
+            <p>Sustainable fisheries provide the primary source of protein for more than 3 billion people, especially in coastal developing nations.</p>
+          </article>
+
+          <article class="poster-card">
+            <span class="card-number">03.</span>
+            <h3>Marine Biodiversity</h3>
+            <p>From microscopic plankton to migrating whales, marine ecosystems form interconnected webs that keep Earth's biosphere balanced.</p>
+          </article>
+
+          <article class="poster-card">
+            <span class="card-number">04.</span>
+            <h3>Blue Economy</h3>
+            <p>Coastal tourism, maritime livelihoods, and marine science depend on thriving habitats rather than short-term overexploitation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION BANNER -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-panel">
+          <div class="cta-panel-copy">
+            <span class="kicker">Next Step · Explore &amp; Act</span>
+            <h2>Ready to Understand the Real Barriers and Take Action?</h2>
+            <p>Learn what is putting marine life at risk, why global targets lag behind, and track your own ocean-friendly habits.</p>
+          </div>
+          <div class="button-row">
+            <a href="issues.html" class="btn btn-primary">Explore Issues</a>
+            <a href="action.html" class="btn btn-coral">Open Action Checklist</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <p class="footer-brand">CherishOur<span>Oceans</span></p>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About SDG 14</a></li>
+            <li><a href="issues.html">Issues</a></li>
+            <li><a href="action.html">Take Action</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CherishOurOceans. Created by Muhammad Khairul Hafiz · 2503-0781 · CDMU2413 Web Development</p>
+        <p>UN Sustainable Development Goal 14: Life Below Water</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

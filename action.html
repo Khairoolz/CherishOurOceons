@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Take Action — CherishOurOceans | SDG 14</title>
+  <meta name="description" content="Discover practical ways to help protect life below water and track your ocean-friendly habits with an interactive SDG 14 checklist.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- SHARED SITE HEADER -->
+  <header class="site-header">
+    <div class="container header-bar">
+      <a href="index.html" class="brand-logo">CherishOur<span>Oceans</span></a>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-pressed="false"
+          aria-label="Switch to Deep Ocean dark theme"
+        >
+          Deep Ocean
+        </button>
+        <a href="contact.html#pledge-section" class="btn btn-coral header-cta">Take Pledge</a>
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          Menu
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About SDG 14</a></li>
+          <li><a href="issues.html">Issues</a></li>
+          <li><a href="action.html" class="active" aria-current="page">Take Action</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+      <div class="container">
+        <div class="page-banner-grid">
+          <div class="page-banner-inner">
+            <span class="kicker">Take Action · How to Help</span>
+            <h1>Small Daily Choices Protect Vast Marine Ecosystems</h1>
+            <p class="lead-text">
+              Ocean conservation does not start only in parliament or research ships—it starts with the packaging we refuse, the seafood we choose, the waterways we keep clean, and the policies we support.
+            </p>
+            <div class="button-row">
+              <a href="#checklist-section" class="btn btn-primary">Try the Action Checklist</a>
+              <a href="contact.html#pledge-section" class="btn btn-yellow">Sign the Ocean Pledge</a>
+            </div>
+          </div>
+
+          <figure class="hero-media-frame">
+            <div class="poster-media">
+              <img
+                src="/src/assets/images/carousel_beach_cleanup_1796484684064.jpg"
+                alt="Volunteers sorting collected coastal plastic waste along a sunny tropical shoreline"
+                referrerpolicy="no-referrer"
+              >
+            </div>
+            <figcaption class="media-caption">
+              Fig. 03 · Local river and beach cleanups stop plastic waste before tides carry it out to sea.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOUR PRACTICAL WAYS TO HELP -->
+    <section class="section" aria-labelledby="ways-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="kicker">How You Can Help</span>
+          <h2 id="ways-heading">Four Practical Ways to Support SDG 14</h2>
+          <p>Whether you are a university student, consumer, or designer, these four everyday habits directly reduce pressure on marine life.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="poster-card">
+            <span class="card-number">01.</span>
+            <h3>Cut Single-Use Plastic</h3>
+            <p>Carry a refillable water bottle, reusable shopping bag, and washable food container to stop disposable plastics from entering local drains.</p>
+          </article>
+
+          <article class="poster-card">
+            <span class="card-number">02.</span>
+            <h3>Choose Sustainable Seafood</h3>
+            <p>Look for certified sustainable seafood labels and avoid endangered species so consumer demand rewards responsible fisheries.</p>
+          </article>
+
+          <article class="poster-card">
+            <span class="card-number">03.</span>
+            <h3>Join Coastal Cleanups</h3>
+            <p>Participate in weekend beach, mangrove, or riverside cleanups with student clubs and environmental groups in your area.</p>
+          </article>
+
+          <article class="poster-card">
+            <span class="card-number">04.</span>
+            <h3>Speak Up &amp; Share</h3>
+            <p>Support plastic-reduction campaigns on campus, share verified UN ocean data, and encourage stronger marine protection policies.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE 3: INTERACTIVE OCEAN ACTION CHECKLIST -->
+    <section id="checklist-section" class="section section-mist" aria-labelledby="checklist-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="kicker">Interactive Habit Tracker</span>
+          <h2 id="checklist-heading">Your Ocean Action Checklist</h2>
+          <p>Tick the habits you already practice or plan to start this week to see your live ocean-action score.</p>
+        </div>
+
+        <div class="wrasse-banner">
+          <svg class="wrasse-svg" viewBox="0 0 80 44" aria-hidden="true">
+            <path d="M12 14 C24 5, 42 5, 56 14 C42 23, 24 23, 12 14 Z" fill="#0A97D9" stroke="#071A2F" stroke-width="2.5"/>
+            <polygon points="12,14 3,7 3,21" fill="#0A97D9" stroke="#071A2F" stroke-width="2.5"/>
+            <line x1="20" y1="14" x2="49" y2="14" stroke="#071A2F" stroke-width="3"/>
+            <circle cx="47" cy="12" r="1.8" fill="#FFFFFF"/>
+            <path d="M24 31 C36 22, 54 22, 68 31 C54 40, 36 40, 24 31 Z" fill="#E84A27" stroke="#071A2F" stroke-width="2.5"/>
+            <polygon points="68,31 77,24 77,38" fill="#E84A27" stroke="#071A2F" stroke-width="2.5"/>
+            <line x1="31" y1="31" x2="60" y2="31" stroke="#071A2F" stroke-width="3"/>
+            <circle cx="33" cy="29" r="1.8" fill="#FFFFFF"/>
+          </svg>
+          <p>
+            <strong>Join the Cleaning Station Crew:</strong> Just like cleaner wrasse work together in pairs to care for entire reefs, small daily habits add up fast when a whole community participates.
+          </p>
+        </div>
+
+        <div class="checklist-box">
+          <div class="progress-header">
+            <p id="checklist-progress" role="status" aria-live="polite">0 / 6 Actions Completed</p>
+            <p id="checklist-message">Start by checking off one ocean-friendly habit below.</p>
+          </div>
+
+          <div class="progress-track" aria-hidden="true">
+            <div id="checklist-bar" class="progress-fill"></div>
+          </div>
+
+          <ul id="action-checklist" class="action-checklist">
+            <li>
+              <label>
+                <input type="checkbox" value="bottle">
+                I use a reusable water bottle and tote bag instead of single-use plastics.
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" value="seafood">
+                I check where seafood comes from and choose sustainably sourced options.
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" value="disposal">
+                I dispose of litter properly so waste never washes into storm drains or rivers.
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" value="reef-safe">
+                I avoid microbeads and choose reef-safe sunscreen when visiting beaches.
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" value="cleanup">
+                I join or support local beach, river, or campus cleanup activities.
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" value="advocate">
+                I share SDG 14 awareness with friends, classmates, or my community.
+              </label>
+            </li>
+          </ul>
+
+          <div class="button-row">
+            <button type="button" id="checklist-reset" class="btn btn-outline">Reset Checklist</button>
+            <a href="contact.html#pledge-section" class="btn btn-coral">Make an Official Pledge</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <p class="footer-brand">CherishOur<span>Oceans</span></p>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About SDG 14</a></li>
+            <li><a href="issues.html">Issues</a></li>
+            <li><a href="action.html">Take Action</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CherishOurOceans. Created by Muhammad Khairul Hafiz · 2503-0781 · CDMU2413 Web Development</p>
+        <p>UN Sustainable Development Goal 14: Life Below Water</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

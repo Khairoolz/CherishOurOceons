@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Issues &amp; Barriers — CherishOurOceans | SDG 14</title>
+  <meta name="description" content="Explore why marine degradation is a critical global issue and what economic, funding, and enforcement barriers prevent SDG 14 implementation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- SHARED SITE HEADER -->
+  <header class="site-header">
+    <div class="container header-bar">
+      <a href="index.html" class="brand-logo">CherishOur<span>Oceans</span></a>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-pressed="false"
+          aria-label="Switch to Deep Ocean dark theme"
+        >
+          Deep Ocean
+        </button>
+        <a href="contact.html#pledge-section" class="btn btn-coral header-cta">Take Pledge</a>
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          Menu
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About SDG 14</a></li>
+          <li><a href="issues.html" class="active" aria-current="page">Issues</a></li>
+          <li><a href="action.html">Take Action</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+      <div class="container">
+        <div class="page-banner-inner">
+          <span class="kicker">Issues &amp; Implementation Barriers · SDG 14</span>
+          <h1>Why Our Oceans Are in Crisis—and What Slows Progress Down</h1>
+          <p class="lead-text">
+            Protecting life below water requires understanding two connected realities: the severe environmental threats damaging marine ecosystems today, and the policy, financial, and enforcement obstacles preventing full implementation of SDG 14.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE 2: DYNAMIC CONTENT FILTER & CARDS -->
+    <section class="section" aria-labelledby="issues-filter-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="kicker">Interactive Category Explorer</span>
+          <h2 id="issues-filter-heading">Filter Ocean Threats vs. Implementation Barriers</h2>
+          <p>Select a category button below to view all challenges, focus only on why marine decline is an urgent issue, or inspect what is blocking global solutions.</p>
+        </div>
+
+        <!-- Filter Toolbar -->
+        <div id="issue-filters" class="filter-toolbar" role="region" aria-label="Filter issues and barriers">
+          <div class="filter-buttons" role="group" aria-label="Category filter buttons">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">
+              All Challenges (8)
+            </button>
+            <button type="button" class="filter-btn" data-filter="issue" aria-pressed="false">
+              Why It Is an Issue (4)
+            </button>
+            <button type="button" class="filter-btn" data-filter="barrier" aria-pressed="false">
+              Implementation Barriers (4)
+            </button>
+          </div>
+          <p id="filter-count" class="filter-count" role="status" aria-live="polite">
+            Showing 8 of 8 items
+          </p>
+        </div>
+
+        <!-- 8 Cards: 4 Issues + 4 Barriers -->
+        <div class="grid-2" id="issues-grid">
+          <!-- ISSUE 1 -->
+          <article class="poster-card issue-card" data-category="issue">
+            <div class="card-image-wrap">
+              <img
+                src="/src/assets/images/carousel_plastic_tide_1796484680862.jpg"
+                alt="Single-use plastic bottles and bags floating in deep blue ocean water"
+                referrerpolicy="no-referrer"
+              >
+            </div>
+            <span class="card-meta">Why It Is an Issue · Marine Pollution</span>
+            <h3>01. Plastic Debris &amp; Microplastics</h3>
+            <p>
+              Millions of tons of disposable packaging, fishing gear, and chemical runoff enter coastal waters every year. Marine turtles, seabirds, and fish mistake plastic for food, allowing toxic microplastics to climb into the human food chain.
+            </p>
+          </article>
+
+          <!-- ISSUE 2 -->
+          <article class="poster-card issue-card" data-category="issue">
+            <div class="card-image-wrap">
+              <img
+                src="/src/assets/images/carousel_kelp_forest_1796484683467.jpg"
+                alt="Underwater marine kelp habitat with schooling fish"
+                referrerpolicy="no-referrer"
+              >
+            </div>
+            <span class="card-meta">Why It Is an Issue · Resource Depletion</span>
+            <h3>02. Overfishing &amp; Collapsing Stocks</h3>
+            <p>
+              More than one-third of global fish stocks are harvested beyond biologically sustainable limits. Industrial bottom trawling strips seafloor habitats and leaves small coastal fishing communities with shrinking catches.
+            </p>
+          </article>
+
+          <!-- ISSUE 3 -->
+          <article class="poster-card issue-card" data-category="issue">
+            <span class="card-meta">Why It Is an Issue · Climate Stress</span>
+            <h3>03. Ocean Warming &amp; Acidification</h3>
+            <p>
+              As oceans absorb excess carbon dioxide and heat, seawater grows warmer and roughly 30% more acidic. This triggers coral bleaching and disrupts vital cleaner wrasse cleaning stations that keep larger reef fish healthy.
+            </p>
+          </article>
+
+          <!-- ISSUE 4 -->
+          <article class="poster-card issue-card" data-category="issue">
+            <span class="card-meta">Why It Is an Issue · Ecosystem Loss</span>
+            <h3>04. Coastal Habitat &amp; Mangrove Loss</h3>
+            <p>
+              Rapid coastal construction, dredging, and untreated wastewater destroy mangroves, wetlands, and seagrass meadows—eliminating vital fish nurseries and natural flood barriers against extreme coastal storms.
+            </p>
+          </article>
+
+          <!-- BARRIER 1 -->
+          <article class="poster-card issue-card" data-category="barrier">
+            <span class="card-meta card-meta-barrier">Implementation Barrier · Governance</span>
+            <h3>05. Weak Enforcement on the High Seas</h3>
+            <p>
+              Nearly two-thirds of the world's oceans lie outside any single country's borders. Monitoring illegal, unreported, and unregulated (IUU) fishing across vast open waters is expensive and difficult without coordinated satellite tracking and international treaties.
+            </p>
+          </article>
+
+          <!-- BARRIER 2 -->
+          <article class="poster-card issue-card" data-category="barrier">
+            <span class="card-meta card-meta-barrier">Implementation Barrier · Finance</span>
+            <h3>06. Severe Conservation Funding Gap</h3>
+            <p>
+              SDG 14 consistently ranks among the least-funded of all 17 UN Sustainable Development Goals. Many coastal and island nations lack the budget to staff marine protected areas, build wastewater plants, or maintain scientific monitoring.
+            </p>
+          </article>
+
+          <!-- BARRIER 3 -->
+          <article class="poster-card issue-card" data-category="barrier">
+            <span class="card-meta card-meta-barrier">Implementation Barrier · Economics</span>
+            <h3>07. Harmful Subsidies &amp; Short-Term Profit</h3>
+            <p>
+              Billions of dollars in government fuel and fleet subsidies still encourage oversized commercial fleets to overfish distant waters, making sustainable low-impact fisheries harder to compete economically.
+            </p>
+          </article>
+
+          <!-- BARRIER 4 -->
+          <article class="poster-card issue-card" data-category="barrier">
+            <span class="card-meta card-meta-barrier">Implementation Barrier · Awareness</span>
+            <h3>08. Fragmented Policies &amp; Low Awareness</h3>
+            <p>
+              Ocean pollution begins inland—in city drains, farms, and packaging supply chains—yet land and marine ministries rarely coordinate. Because underwater damage is out of sight for most urban residents, public urgency often lags behind the science.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION BANNER -->
+    <section class="section section-mist">
+      <div class="container">
+        <div class="cta-panel">
+          <div class="cta-panel-copy">
+            <span class="kicker">From Awareness to Action</span>
+            <h2>Every Barrier Starts Shifting When Communities Demand Better</h2>
+            <p>Explore practical actions you can adopt right now and measure your daily impact with our interactive checklist.</p>
+          </div>
+          <div class="button-row">
+            <a href="action.html" class="btn btn-coral">Go to Take Action</a>
+            <a href="about.html#official-sources" class="btn btn-outline">Check UN Sources</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <p class="footer-brand">CherishOur<span>Oceans</span></p>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About SDG 14</a></li>
+            <li><a href="issues.html">Issues</a></li>
+            <li><a href="action.html">Take Action</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CherishOurOceans. Created by Muhammad Khairul Hafiz · 2503-0781 · CDMU2413 Web Development</p>
+        <p>UN Sustainable Development Goal 14: Life Below Water</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

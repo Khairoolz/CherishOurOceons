@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Ocean Pledge — CherishOurOceans | SDG 14</title>
+  <meta name="description" content="Contact the CherishOurOceans student awareness project or submit your personal ocean conservation pledge with live form validation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="   preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- SHARED SITE HEADER -->
+  <header class="site-header">
+    <div class="container header-bar">
+      <a href="index.html" class="brand-logo">CherishOur<span>Oceans</span></a>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-pressed="false"
+          aria-label="Switch to Deep Ocean dark theme"
+        >
+          Deep Ocean
+        </button>
+        <a href="contact.html#pledge-section" class="btn btn-coral header-cta">Take Pledge</a>
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          Menu
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About SDG 14</a></li>
+          <li><a href="issues.html">Issues</a></li>
+          <li><a href="action.html">Take Action</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+      <div class="container">
+        <div class="page-banner-inner">
+          <span class="kicker">Contact &amp; Community Pledge</span>
+          <h1>Get Involved &amp; Share Your Ocean Commitment</h1>
+          <p class="lead-text">
+            Have a question about SDG 14, want to join a student coastal cleanup, or ready to write your personal pledge for life below water? Reach out using the form below.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE 4: CONTACT INFO & LIVE VALIDATED FORM -->
+    <section id="pledge-section" class="section" aria-labelledby="contact-form-heading">
+      <div class="container">
+        <div class="contact-layout">
+          <!-- Contact Information Panel -->
+          <aside class="contact-info-card" aria-label="Project contact information">
+            <span class="kicker">Reach the Project Desk</span>
+            <h2>CherishOurOceans Campus Initiative</h2>
+            <p>
+              This awareness website was created for CDMU2413 Web Development to encourage practical student engagement with UN SDG 14: Life Below Water.
+            </p>
+
+            <ul class="contact-details">
+              <li>
+                <strong>Project Author</strong>
+                Muhammad Khairul Hafiz · Diploma in Graphic Design
+              </li>
+              <li>
+                <strong>Campus Location</strong>
+                Cyberjaya, Selangor, Malaysia
+              </li>
+              <li>
+                <strong>Email Contact</strong>
+                <a href="mailto:hello@cherishouroceans.edu">hello@cherishouroceans.edu</a>
+              </li>
+              <li>
+                <strong>Volunteer Meetups</strong>
+                First Saturday of every month · Coastal &amp; River Cleanups
+              </li>
+            </ul>
+          </aside>
+
+          <!-- Contact & Pledge Form -->
+          <div class="form-card">
+            <span class="kicker">Interactive Form · Live Validation</span>
+            <h2 id="contact-form-heading">Send a Message or Ocean Pledge</h2>
+            <p>All fields are required. Validation feedback updates live as you complete each input.</p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="full-name">Full Name</label>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="full-name"
+                  placeholder="e.g. Aina Sofea"
+                  autocomplete="name"
+                  aria-describedby="name-error"
+                >
+                <span id="name-error" class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="e.g. aina@example.com"
+                  autocomplete="email"
+                  aria-describedby="email-error"
+                >
+                <span id="email-error" class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="topic">How Would You Like to Connect?</label>
+                <select id="topic" name="topic" aria-describedby="topic-error">
+                  <option value="">-- Choose a topic --</option>
+                  <option value="Ocean Pledge">Make a Personal Ocean Pledge</option>
+                  <option value="Beach Cleanup">Volunteer for a Coastal Cleanup</option>
+                  <option value="Campus Collaboration">Campus Awareness Collaboration</option>
+                  <option value="General Inquiry">General SDG 14 Question</option>
+                </select>
+                <span id="topic-error" class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Your Message or Ocean Pledge</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="I pledge to help protect life below water by..."
+                  aria-describedby="message-error"
+                ></textarea>
+                <span id="message-error" class="field-error" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Submit Message &amp; Pledge</button>
+
+              <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <p class="footer-brand">CherishOur<span>Oceans</span></p>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About SDG 14</a></li>
+            <li><a href="issues.html">Issues</a></li>
+            <li><a href="action.html">Take Action</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CherishOurOceans. Created by Muhammad Khairul Hafiz · 2503-0781 · CDMU2413 Web Development</p>
+        <p>UN Sustainable Development Goal 14: Life Below Water</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
